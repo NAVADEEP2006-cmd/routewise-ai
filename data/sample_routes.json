@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "disclaimer": "Illustrative academic demonstration estimates for Bangalore commutes. Not live traffic, real-time surge pricing, or verified ticket fares.",
+    "currency": "INR",
+    "last_updated": "2026-12-08"
+  },
+  "routes": [
+    {
+      "origin": "BMSCE",
+      "destination": "Whitefield",
+      "distance_km": 24.5,
+      "corridor_notes": "Basavanagudi -> MG Road / Purple Line corridor or ORR/Marathahalli road route",
+      "demo_flood_risk": {
+        "has_verified_data": false,
+        "status": "Unavailable (No live flood sensor feed)",
+        "affected_modes": []
+      },
+      "modes": {
+        "Namma Metro": {
+          "duration_min": 52,
+          "cost_inr": 60,
+          "base_stress": 22,
+          "rain_exposure": 10,
+          "advantages": ["Traffic-free Purple Line transit", "Weather-proof stations and coaches", "Predictable schedule"],
+          "disadvantages": ["First/last-mile walk or auto needed from BMSCE to National College/Lalbagh"],
+          "notes": "Board Green/Purple Line via Majestic interchange to Whitefield (Kadugodi)."
+        },
+        "Bike": {
+          "duration_min": 65,
+          "cost_inr": 85,
+          "base_stress": 72,
+          "rain_exposure": 95,
+          "advantages": ["Door-to-door flexibility", "Low fuel cost", "Can filter through narrow bottlenecks"],
+          "disadvantages": ["High exposure to rain and dust", "Fatiguing 24+ km ride across city traffic"],
+          "notes": "Via Richmond Circle, Old Airport Road, and Marathahalli."
+        },
+        "Car": {
+          "duration_min": 80,
+          "cost_inr": 260,
+          "base_stress": 68,
+          "rain_exposure": 20,
+          "advantages": ["Weather-protected cabin", "Comfortable seating and AC"],
+          "disadvantages": ["Heavy congestion near Marathahalli/ORR", "High fuel and parking cost"],
+          "notes": "Subject to peak-hour bottlenecks along Old Airport Road / ORR."
+        },
+        "Cab": {
+          "duration_min": 78,
+          "cost_inr": 520,
+          "base_stress": 45,
+          "rain_exposure": 20,
+          "advantages": ["No driving or parking effort", "Door-to-door AC comfort"],
+          "disadvantages": ["Expensive fare", "Possible surge pricing during rain or peak hours"],
+          "notes": "Illustrative non-surge sedan/hatchback estimate."
+        },
+        "BMTC Bus": {
+          "duration_min": 92,
+          "cost_inr": 45,
+          "base_stress": 60,
+          "rain_exposure": 35,
+          "advantages": ["Most economical public option", "Vayu Vajra / AC Volvo availability on trunk corridors"],
+          "disadvantages": ["Slowest due to multiple stops and mixed traffic", "Crowded during peak hours"],
+          "notes": "Direct or 1-transfer bus via Majestic/Shivajinagar."
+        }
+      }
+    },
+    {
+      "origin": "BMSCE",
+      "destination": "Majestic",
+      "distance_km": 5.5,
+      "corridor_notes": "Short central Bangalore hop via Bull Temple Road -> KR Market / National College",
+      "demo_flood_risk": {
+        "has_verified_data": false,
+        "status": "Unavailable (No live flood sensor feed)",
+        "affected_modes": []
+      },
+      "modes": {
+        "Namma Metro": {
+          "duration_min": 18,
+          "cost_inr": 20,
+          "base_stress": 18,
+          "rain_exposure": 10,
+          "advantages": ["Direct Green Line from National College to Majestic", "Very fast and reliable"],
+          "disadvantages": ["Short walk/feeder from BMSCE campus to National College station"],
+          "notes": "3 stops on Green Line."
+        },
+        "Bike": {
+          "duration_min": 20,
+          "cost_inr": 25,
+          "base_stress": 48,
+          "rain_exposure": 90,
+          "advantages": ["Quick door-to-door hop", "Minimal parking hassle for two-wheelers"],
+          "disadvantages": ["KR Market congestion", "Unsafe/uncomfortable in rain"],
+          "notes": "Via Chamrajpet / KR Market."
+        },
+        "Car": {
+          "duration_min": 30,
+          "cost_inr": 75,
+          "base_stress": 62,
+          "rain_exposure": 20,
+          "advantages": ["Sheltered from rain"],
+          "disadvantages": ["Difficult parking near Majestic", "Slow through KR Market"],
+          "notes": "Parking near Kempegowda Bus Station can add delays."
+        },
+        "Cab": {
+          "duration_min": 28,
+          "cost_inr": 150,
+          "base_stress": 35,
+          "rain_exposure": 20,
+          "advantages": ["Door-to-door convenience", "No parking worry"],
+          "disadvantages": ["High cost per km for a short 5.5 km trip"],
+          "notes": "Auto/cab pickup near Bull Temple Road."
+        },
+        "BMTC Bus": {
+          "duration_min": 28,
+          "cost_inr": 20,
+          "base_stress": 45,
+          "rain_exposure": 30,
+          "advantages": ["Frequent buses from Basavanagudi/Hanumanthanagar", "Very cheap"],
+          "disadvantages": ["Minor delays at KR Market signal"],
+          "notes": "High-frequency routes terminate directly at KBS Majestic."
+        }
+      }
+    },
+    {
+      "origin": "BMSCE",
+      "destination": "Manyata Tech Park",
+      "distance_km": 17.5,
+      "corridor_notes": "South-to-North corridor via Hebbal Flyover / ORR",
+      "demo_flood_risk": {
+        "has_verified_data": false,
+        "status": "Unavailable (No live flood sensor feed)",
+        "affected_modes": []
+      },
+      "modes": {
+        "Namma Metro": {
+          "duration_min": 48,
+          "cost_inr": 50,
+          "base_stress": 30,
+          "rain_exposure": 25,
+          "advantages": ["Bypasses city-center traffic up to Nagawara/Peenya/MG Road", "Predictable core leg"],
+          "disadvantages": ["Requires last-mile feeder bus/auto to Manyata Tech Park gate"],
+          "notes": "Metro + short feeder leg to Manyata."
+        },
+        "Bike": {
+          "duration_min": 50,
+          "cost_inr": 65,
+          "base_stress": 70,
+          "rain_exposure": 95,
+          "advantages": ["Fastest point-to-point in dry off-peak hours", "Low fuel cost"],
+          "disadvantages": ["Hebbal flyover congestion", "High exposure to rain and exhaust"],
+          "notes": "Via Mekhri Circle and Hebbal."
+        },
+        "Car": {
+          "duration_min": 65,
+          "cost_inr": 200,
+          "base_stress": 66,
+          "rain_exposure": 20,
+          "advantages": ["Protected from weather", "Comfortable for tech park commute"],
+          "disadvantages": ["Severe bottlenecks at Mekhri Circle and Hebbal"],
+          "notes": "Peak-hour delays near Hebbal junction."
+        },
+        "Cab": {
+          "duration_min": 62,
+          "cost_inr": 410,
+          "base_stress": 42,
+          "rain_exposure": 20,
+          "advantages": ["Hands-free commute", "Drops directly at Manyata gate"],
+          "disadvantages": ["Expensive for daily commute", "Surge pricing in rain"],
+          "notes": "Illustrative sedan/mini estimate."
+        },
+        "BMTC Bus": {
+          "duration_min": 72,
+          "cost_inr": 40,
+          "base_stress": 55,
+          "rain_exposure": 35,
+          "advantages": ["Very affordable", "Direct ORR/Hebbal KIA & 500-series connections"],
+          "disadvantages": ["Longer travel time and standing crowd at peak hours"],
+          "notes": "Transfer at Majestic or Mekhri Circle."
+        }
+      }
+    },
+    {
+      "origin": "HSR Layout",
+      "destination": "Manyata Tech Park",
+      "distance_km": 22.0,
+      "corridor_notes": "Outer Ring Road (ORR) IT corridor via Silk Board, Bellandur, KR Puram, Hebbal",
+      "demo_flood_risk": {
+        "has_verified_data": true,
+        "status": "Demo Alert: Historical waterlogging reported near Silk Board & Bellandur during heavy rain",
+        "affected_modes": ["Bike", "Car", "Cab", "BMTC Bus"]
+      },
+      "modes": {
+        "Namma Metro": {
+          "duration_min": 58,
+          "cost_inr": 65,
+          "base_stress": 32,
+          "rain_exposure": 25,
+          "advantages": ["Avoids ORR waterlogging on core rail stretch", "Consistent transit time"],
+          "disadvantages": ["Requires feeder bus/auto at both HSR and Manyata ends"],
+          "notes": "Feeder to Metro + last-mile feeder."
+        },
+        "Bike": {
+          "duration_min": 60,
+          "cost_inr": 80,
+          "base_stress": 78,
+          "rain_exposure": 95,
+          "advantages": ["Low cost", "Can navigate slow ORR lanes"],
+          "disadvantages": ["Unsafe in ORR waterlogging", "High stress at Silk Board and KR Puram"],
+          "notes": "High fatigue along ORR."
+        },
+        "Car": {
+          "duration_min": 78,
+          "cost_inr": 240,
+          "base_stress": 74,
+          "rain_exposure": 25,
+          "advantages": ["Dry interior"],
+          "disadvantages": ["ORR & Silk Board gridlock", "Risk of waterlogged underpasses"],
+          "notes": "Heavy delays during peak IT hours."
+        },
+        "Cab": {
+          "duration_min": 75,
+          "cost_inr": 480,
+          "base_stress": 48,
+          "rain_exposure": 25,
+          "advantages": ["No driving stress in ORR traffic"],
+          "disadvantages": ["High fare + rain surge", "Still stuck in ORR congestion"],
+          "notes": "Illustrative ORR cab estimate."
+        },
+        "BMTC Bus": {
+          "duration_min": 85,
+          "cost_inr": 45,
+          "base_stress": 58,
+          "rain_exposure": 35,
+          "advantages": ["500-series ORR buses are frequent and cheap"],
+          "disadvantages": ["Slow during ORR bottlenecks"],
+          "notes": "500D / 500CA along Outer Ring Road."
+        }
+      }
+    },
+    {
+      "origin": "Yeshwanthpur",
+      "destination": "Whitefield",
+      "distance_km": 27.0,
+      "corridor_notes": "West-to-East cross-city route via Majestic Metro interchange",
+      "demo_flood_risk": {
+        "has_verified_data": false,
+        "status": "Unavailable (No live flood sensor feed)",
+        "affected_modes": []
+      },
+      "modes": {
+        "Namma Metro": {
+          "duration_min": 56,
+          "cost_inr": 60,
+          "base_stress": 20,
+          "rain_exposure": 10,
+          "advantages": ["Direct Green -> Purple Line via Majestic", "Fastest & most reliable in all weather"],
+          "disadvantages": ["Moderate rush-hour crowding at Majestic interchange"],
+          "notes": "Ideal Metro-to-Metro corridor."
+        },
+        "Bike": {
+          "duration_min": 72,
+          "cost_inr": 95,
+          "base_stress": 75,
+          "rain_exposure": 95,
+          "advantages": ["No transfers"],
+          "disadvantages": ["Long cross-city ride", "Severe rain & pollution exposure"],
+          "notes": "Via Mekhri Circle, Indiranagar, KR Puram."
+        },
+        "Car": {
+          "duration_min": 88,
+          "cost_inr": 290,
+          "base_stress": 72,
+          "rain_exposure": 20,
+          "advantages": ["Private cabin"],
+          "disadvantages": ["Slowest cross-city road journey", "High fuel cost"],
+          "notes": "Heavy bottlenecks at Tin Factory & KR Puram."
+        },
+        "Cab": {
+          "duration_min": 85,
+          "cost_inr": 580,
+          "base_stress": 46,
+          "rain_exposure": 20,
+          "advantages": ["Door-to-door comfort"],
+          "disadvantages": ["Very expensive compared to Metro"],
+          "notes": "Illustrative cross-city cab fare."
+        },
+        "BMTC Bus": {
+          "duration_min": 98,
+          "cost_inr": 50,
+          "base_stress": 62,
+          "rain_exposure": 35,
+          "advantages": ["Budget-friendly"],
+          "disadvantages": ["Nearly 2 hours in peak traffic"],
+          "notes": "Requires transfer at Majestic or KR Puram."
+        }
+      }
+    }
+  ]
+}
